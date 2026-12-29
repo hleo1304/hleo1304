@@ -8,8 +8,8 @@ I work on coursework and personal projects in Python, SQL, Java, C/C++, and Andr
 
 ### Projects
 
+- **[short-blocker](https://github.com/hleo1304/short-blocker) ([Website](https://hleo1304.github.io/short-blocker/)):** Minimalist, 100% local Android app (Kotlin, Jetpack Compose, `AccessibilityService`) that surgically blocks short-video feeds (Instagram Reels, YouTube Shorts, TikTok Feed, Snapchat Spotlight, Facebook Reels) and full apps, with per-day limits, routines, Pomodoro, opt-in deferred notifications, and local 7-day analytics.
 - **[Eval-IoT](https://github.com/hleo1304/eval-iot):** University database project (PostgreSQL 16 and Streamlit) built to store and compare LLM security benchmarks on IoT scenarios.
-- **[short-blocker](https://github.com/hleo1304/short-blocker):** Lightweight Android app using `AccessibilityService` to block Instagram Reels and YouTube Shorts.
 - **[chinese-mnist-classification](https://github.com/hleo1304/chinese-mnist-classification):** Comparison of Random Forest, MLP, RBF SVM, and a 2D CNN (97.6% test accuracy) on 15,000 handwritten characters.
 - **[statistical-data-analysis-pca-anova](https://github.com/hleo1304/statistical-data-analysis-pca-anova):** Python scripts for Principal Component Analysis (PCA) and ANOVA testing on real datasets.
 
@@ -27,6 +27,7 @@ I work on coursework and personal projects in Python, SQL, Java, C/C++, and Andr
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 
 **Libraries & Tools**
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
