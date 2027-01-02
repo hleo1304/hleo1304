@@ -2,13 +2,14 @@
 
 3rd-year Civil Engineering student in **Computer Science & Management** at the **Faculté Polytechnique de Mons (UMONS)**, Belgium.
 
-I work on coursework and personal projects in Python, SQL, Java, C/C++, and Android, mainly around databases, machine learning, and practical tools.
+I work on coursework and personal projects in Python, SQL, Java, C/C++, and Android, mainly around databases, machine learning, and practical local-first tools.
 
 ---
 
 ### Projects
 
-- **[Ocrel](https://github.com/hleo1304/Ocrel) ([Website](https://hleo1304.github.io/Ocrel/)):** Minimalist, 100% local Android app (Kotlin, Jetpack Compose, `AccessibilityService`) that surgically blocks short-video feeds (Instagram Reels, YouTube Shorts, TikTok Feed, Snapchat Spotlight, Facebook Reels) and full apps, with per-day limits, routines, Pomodoro, opt-in deferred notifications, and local 7-day analytics.
+- **[Ocrel](https://ocrel.pages.dev/) ([Portal repo](https://github.com/hleo1304/ocrel-web)):** Umbrella portal for my minimalist, ad-free, local-first software projects on Android and Desktop ([Focus](https://ocrel.pages.dev/focus/), [Training](https://ocrel.pages.dev/training/), [Nutrition](https://ocrel.pages.dev/nutrition/), and [Study](https://ocrel.pages.dev/study/)).
+- **[Ocrel Focus](https://github.com/hleo1304/ocrel-focus) ([Website & live demo](https://ocrel.pages.dev/focus/)):** Minimalist, 100% local Android app (Kotlin, Jetpack Compose, `AccessibilityService`) that selectively blocks short-video feeds (Instagram Reels, YouTube Shorts, TikTok Feed, Snapchat Spotlight, Facebook Reels) and chosen apps without breaking messages, with per-day limits, routines, Pomodoro, and local 7-day analytics.
 - **[Eval-IoT](https://github.com/hleo1304/eval-iot):** University database project (PostgreSQL 16 and Streamlit) built to store and compare LLM security benchmarks on IoT scenarios.
 - **[chinese-mnist-classification](https://github.com/hleo1304/chinese-mnist-classification):** Comparison of Random Forest, MLP, RBF SVM, and a 2D CNN (97.6% test accuracy) on 15,000 handwritten characters.
 - **[statistical-data-analysis-pca-anova](https://github.com/hleo1304/statistical-data-analysis-pca-anova):** Python scripts for Principal Component Analysis (PCA) and ANOVA testing on real datasets.
@@ -38,5 +39,6 @@ I work on coursework and personal projects in Python, SQL, Java, C/C++, and Andr
 
 ### Contact
 
+- **Website:** [ocrel.pages.dev](https://ocrel.pages.dev/)
 - **LinkedIn:** [linkedin.com/in/leo-halepidis](https://www.linkedin.com/in/leo-halepidis)
 - **Email:** Leo.Halepidis@student.umons.ac.be
